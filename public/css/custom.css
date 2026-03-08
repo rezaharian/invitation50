@@ -1,0 +1,169 @@
+/* =========================
+GLOBAL
+========================= */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #2c3e50;
+}
+
+
+/* =========================
+NAVBAR
+========================= */
+
+.navbar {
+    background: linear-gradient(90deg,#2e8b57,#3aa76d);
+    padding: 0.7rem 1.2rem;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: .3px;
+}
+
+
+/* =========================
+CARD
+========================= */
+
+.card {
+    border: 1px solid #e6e9ef;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+}
+
+.card-header {
+    background: #ffffff;
+    border-bottom: 1px solid #eef1f5;
+    font-weight: 600;
+}
+
+
+/* =========================
+TABLE
+========================= */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead {
+    background: #f8fafc;
+}
+
+.table th {
+    font-size: .9rem;
+    font-weight: 600;
+    color: #555;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+
+/* =========================
+FORM
+========================= */
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #e3e6eb;
+    padding: .55rem .7rem;
+}
+
+.form-control:focus {
+    border-color: #3aa76d;
+    box-shadow: 0 0 0 .12rem rgba(58,167,109,.15);
+}
+
+
+/* =========================
+BUTTON
+========================= */
+
+.btn-primary {
+    background: #2e8b57;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #26794b;
+}
+
+.btn-outline-danger {
+    border-color: #e2e5ea;
+}
+
+.btn-outline-danger:hover {
+    background: #f8d7da;
+    border-color: #f1b0b7;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+
+/* =========================
+BADGE
+========================= */
+
+.badge {
+    font-size: .85rem;
+    background: #2e8b57;
+}
+
+
+/* =========================
+CONTAINER
+========================= */
+
+.container {
+    max-width: 1050px;
+}
+
+
+/* =========================
+DESKTOP
+========================= */
+
+@media (min-width: 992px) {
+
+    main {
+        padding: 2rem 3rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+
+}
+
+
+/* =========================
+MOBILE
+========================= */
+
+@media (max-width: 576px) {
+
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .table th {
+        font-size: .85rem;
+    }
+
+}
